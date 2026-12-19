@@ -1,5 +1,7 @@
 # Pip’s Parcels
 
+> **Archived standalone app.** This game is now maintained in [ALL (Amos Labs Learning)](https://github.com/edwinavalos/ALL). See the [current game source](https://github.com/edwinavalos/ALL/tree/main/src/pip-parcels) and use the ALL repository for issues and updates.
+
 An offline Android 13+ puzzle game. Help Pip the penguin push every parcel onto a star.
 
 Tap a neighboring parcel to push. Tap a reachable floor tile to walk around the boxes, or swipe one square at a time. Tap the arrow to take a suggested step. A green check marks a delivery. Undo reverses one action and Retry restarts the current board. Stars stay earned.
